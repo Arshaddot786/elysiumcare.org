@@ -4,7 +4,7 @@
 
 Tagline: "Survived to protect. Built to never harm."
 
-Last updated: 2026-11-30
+Last updated: 2026-12-04
 
 ## About
 - [Our Story](https://elysiumcare.org/founder-story.html): Why Elysium Care was founded.
@@ -12,14 +12,18 @@ Last updated: 2026-11-30
 - [FAQ](https://elysiumcare.org/faq.html): Answers about pricing, plans, scam recovery support, and staff verification.
 
 ## Services
-- [Services & Plans](https://elysiumcare.org/services.html): Senior companionship via live video calls: Essential Check-In ($149/mo), Companion & Protection ($249/mo) and Premium Dignity ($349/mo), each with a one-time personalisation fee; scam recovery program; free scam stabilization (first 2 sessions always free).
+- [Services & Plans](https://elysiumcare.org/services.html): Senior companionship via live video calls: Essential Check-In ($149/mo), Companion & Protection ($249/mo) and Premium Dignity ($349/mo), each with a one-time personalisation fee; scam recovery program; scam stabilization (first 2 sessions completely free).
 - [Heartbreak Recovery](https://elysiumcare.org/heartbreak-recovery.html): Non-clinical coaching, 8-week and 90-day programs, group circles (from $49/month) and same-day support calls. Coaching, not therapy.
 - [Corporate & Group Programs](https://elysiumcare.org/corporate-wellbeing.html): Quoted wellbeing programs and workshops for remote teams and community groups.
-- [Free Scam Recovery](https://elysiumcare.org/scam-recovery.html): Free emotional recovery support for scam survivors — first 2 sessions always free, no exceptions.
+- [Free Scam Recovery](https://elysiumcare.org/scam-recovery.html): Emotional recovery support for scam survivors — first 2 sessions completely free.
 
 ## Education
 - [Scam Education & Awareness](https://elysiumcare.org/scam-education.html): The anatomy of a romance scam, eight warning signs, and how to help a loved one who may be targeted.
 - [Free & Premium Ebooks](https://elysiumcare.org/ebooks.html): 14 ebooks on scam protection, loneliness recovery, and heartbreak healing. Two are always free: any one ebook of the reader's choice, plus the 72-Hour Emergency Scam Guide.
+
+## Guides
+- [Holiday loneliness in seniors](https://elysiumcare.org/holiday-loneliness-seniors.html): How to be there for a parent who lives alone, even from far away.
+- [Recovery scams](https://elysiumcare.org/recovery-scams-get-money-back.html): When someone offers to get your money back for a fee, and what to do instead.
 
 ## Contact
 - [Get Started](https://elysiumcare.org/contact.html): Contact form and inquiry options.
