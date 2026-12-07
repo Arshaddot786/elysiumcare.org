@@ -4,7 +4,7 @@
 
 Tagline: "Survived to protect. Built to never harm."
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## About
 - [Our Story](https://elysiumcare.org/founder-story.html): Why Elysium Care was founded.
@@ -22,6 +22,10 @@ Last updated: 2026-12-04
 - [Free & Premium Ebooks](https://elysiumcare.org/ebooks.html): 14 ebooks on scam protection, loneliness recovery, and heartbreak healing. Two are always free: any one ebook of the reader's choice, plus the 72-Hour Emergency Scam Guide.
 
 ## Guides
+- [Your Parent Is Sending Money to Someone Online: What to Do Now](https://elysiumcare.org/parent-sending-money-to-someone-online.html): Is your mom or dad sending money to someone they met online? Stay calm, protect the next payment, call the bank and report it. A gentle step-by-step guide.
+- [When Mom or Dad Won’t Believe It’s a Scam: What to Say](https://elysiumcare.org/parent-wont-believe-its-a-scam.html): When a parent won't believe it's a scam, arguing rarely helps. Use calm questions, avoid blame, bring in someone they trust and protect the money.
+- [How to Check On an Elderly Parent Who Lives Far Away](https://elysiumcare.org/check-on-elderly-parent-far-away.html): Live far from your mom or dad? Build a simple check-in routine: set call times, a local contact, a shared list and a plan for when nobody answers.
+- [Daily Check-In Services for Seniors Who Live Alone: Your Options](https://elysiumcare.org/daily-check-in-service-seniors.html): Compare free check-in programmes, apps, paid live calls and companionship for a senior who lives alone, with costs checked and honest limits.
 - [Holiday loneliness in seniors](https://elysiumcare.org/holiday-loneliness-seniors.html): How to be there for a parent who lives alone, even from far away.
 - [Recovery scams](https://elysiumcare.org/recovery-scams-get-money-back.html): When someone offers to get your money back for a fee, and what to do instead.
 - ["Medicare is calling" scams](https://elysiumcare.org/medicare-scam-calls.html): What real Medicare never does, and how to hang up without guilt.
