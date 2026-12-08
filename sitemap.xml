@@ -1,95 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://elysiumcare.org/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/services.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/founder-story.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/scam-recovery.html</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/scam-education.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/ebooks.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/heartbreak-recovery.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/corporate-wellbeing.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/faq.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/contact.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/join-team.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/affiliate-program.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/ethics-standards.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/privacy-policy.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/terms-of-service.html</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/holiday-loneliness-seniors.html</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/recovery-scams-get-money-back.html</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/medicare-scam-calls.html</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/grandparent-scam-family-emergency.html</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/parent-sending-money-to-someone-online.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/parent-wont-believe-its-a-scam.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/check-on-elderly-parent-far-away.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://elysiumcare.org/daily-check-in-service-seniors.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
+<url><loc>https://elysiumcare.org/affiliate-program.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://elysiumcare.org/check-on-elderly-parent-far-away.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/contact.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://elysiumcare.org/corporate-wellbeing.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://elysiumcare.org/daily-check-in-service-seniors.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/ebooks.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://elysiumcare.org/ethics-standards.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://elysiumcare.org/faq.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://elysiumcare.org/founder-story.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/free-session.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+<url><loc>https://elysiumcare.org/grandparent-scam-family-emergency.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/guides.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://elysiumcare.org/heartbreak-recovery.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://elysiumcare.org/holiday-loneliness-seniors.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+<url><loc>https://elysiumcare.org/join-team.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://elysiumcare.org/medicare-scam-calls.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/parent-sending-money-to-someone-online.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/parent-wont-believe-its-a-scam.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/privacy-policy.html</loc><lastmod>2026-12-08</lastmod><priority>0.3</priority></url>
+<url><loc>https://elysiumcare.org/recovery-scams-get-money-back.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://elysiumcare.org/scam-education.html</loc><lastmod>2026-12-08</lastmod><priority>0.85</priority></url>
+<url><loc>https://elysiumcare.org/scam-recovery.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+<url><loc>https://elysiumcare.org/services.html</loc><lastmod>2026-12-08</lastmod><priority>0.95</priority></url>
+<url><loc>https://elysiumcare.org/talk.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+<url><loc>https://elysiumcare.org/terms-of-service.html</loc><lastmod>2026-12-08</lastmod><priority>0.3</priority></url>
 </urlset>
